@@ -1,0 +1,1 @@
+특정 user의 product ranking score 별 내림차순 정렬 리스트
