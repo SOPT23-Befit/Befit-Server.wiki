@@ -3,45 +3,45 @@ Welcome to the Befit-Server wiki!
 API 명세서
 
 - auth 
-  - 로그인 
+  - [로그인](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8) 
 
 - user
-  - 회원 조회 
-  - 회원 가입
-  - 회원 정보 수정
-  - 회원 탈퇴 
+  - [회원 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A1%B0%ED%9A%8C)
+  - [회원 가입](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
+  - [회원 정보 수정](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
+  - [회원 탈퇴](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
 
 
 - like
-  - 좋아요 한 상품 리스트 조회 
-  - 상품 좋아요 
-  - 상품 좋아요 취소 
-  - 좋아요 한 브랜드 리스트 조회 
-  - 브랜드 좋아요 
-  - 브랜드 좋아요 취소 
+  - [좋아요 한 상품 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%ED%95%9C-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) 
+  - [상품 좋아요](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EC%A2%8B%EC%95%84%EC%9A%94)
+  - [상품 좋아요 취소](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C) 
+  - [좋아요 한 브랜드 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%ED%95%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+  - [브랜드 좋아요](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A2%8B%EC%95%84%EC%9A%94) 
+  - [브랜드 좋아요 취소](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C) 
 
 
 - Brand
-  - 모든 브랜드 리스트 불러오기 
-  - 특정 브랜드 정보 불러오기 
+  - [모든 브랜드 리스트 불러오기](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
+  - [특정 브랜드 정보 불러오기](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A0%95%EB%B3%B4-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 
 
 - Product
-  - 모든 상품 리스트 불러오기
-  - 특정 상품 정보 불러오기 
+  - [모든 상품 리스트 불러오기](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
+  - [특정 상품 정보 불러오기](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%83%81%ED%92%88-%EC%A0%95%EB%B3%B4-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
 
 
 - closet
-  - 나에게 맞는 옷 등록 
-  - 나에게 맞는 옷 삭제 
-  - 나에게 맞는 옷 리스트 조회 
-  - 나에게 맞는 특정 옷 조회 
-  - 두 개의 옷 사이즈 비교 조회 
+  - [나에게 맞는 옷 등록](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%98%B7-%EB%93%B1%EB%A1%9D)
+  - [나에게 맞는 옷 삭제](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%98%B7-%EC%82%AD%EC%A0%9C)
+  - [나에게 맞는 옷 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%98%B7-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+  - [나에게 맞는 특정 옷 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EB%8A%94-%ED%8A%B9%EC%A0%95-%EC%98%B7-%EC%A1%B0%ED%9A%8C) 
+  - [두 개의 옷 사이즈 비교 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%91%90-%EA%B0%9C%EC%9D%98-%EC%98%B7-%EC%82%AC%EC%9D%B4%EC%A6%88-%EB%B9%84%EA%B5%90-%EC%A1%B0%ED%9A%8C)
 
 
 - Count_brand
-  - 특정 user의 brand ranking score 별 내림차순 정렬 리스트
+  - [특정 user의 brand ranking score 별 내림차순 정렬 리스트](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-user%EC%9D%98-brand-ranking-score-%EB%B3%84-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EC%A0%95%EB%A0%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
 
 
 - Count_product
-  - 특정 user의 product ranking score 별 내림차순 정렬 리스트 
+  - [특정 user의 product ranking score 별 내림차순 정렬 리스트](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-user%EC%9D%98-product-ranking-score-%EB%B3%84-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EC%A0%95%EB%A0%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
