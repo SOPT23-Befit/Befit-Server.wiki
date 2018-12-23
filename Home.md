@@ -40,12 +40,8 @@ API 명세서
 
 
 - Count_brand
-  - 특정 user가 좋아요를 누른 특정 brand의 가산치 증가 
-  - 특정 user가 좋아요를 취소한 특정 brand의 가산치 감소
   - 특정 user의 brand ranking score 별 내림차순 정렬 리스트
 
 
 - Count_product
-  - 특정 user가 좋아요를 누른 특정 product의 가산치 증가
-  - 특정 user가 좋아요를 취소한 특정 product의 가산치 감소
   - 특정 user의 product ranking score 별 내림차순 정렬 리스트 
