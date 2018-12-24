@@ -21,7 +21,7 @@ Application: token
     "message": "score 기준 내림차순 정렬 브랜드 랭킹 리스트 조회 성공",
     "data": [
         {
-            "b_id" : 1,
+                        "b_id" : 1,
 			"u_id" : 3,
 			"b_name" : "유니클로",
 			"b_info" : "유니클로 인포메이션",
@@ -31,7 +31,7 @@ Application: token
 			"b_style2" : "CASUAL"
         },
         {
-            "b_id" : 1,
+                        "b_id" : 1,
 			"u_id" : 3,
 			"b_name" : "유니클로",
 			"b_info" : "유니클로 인포메이션",
