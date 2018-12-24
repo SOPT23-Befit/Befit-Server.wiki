@@ -1,9 +1,6 @@
 Welcome to the Befit-Server wiki!
 
 API 명세서
-Welcome to the Befit-Server wiki!
-
-API 명세서
 
 - auth 
 
