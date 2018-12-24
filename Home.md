@@ -9,6 +9,8 @@ API 명세서
   - [회원 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A1%B0%ED%9A%8C)
   - [회원 가입](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
   - [회원 정보 수정](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
+  - 특정 회원 브랜드 수정
+  - 특정 회원 통합 로그인 폼 정보 수정
   - [회원 탈퇴](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
 
 
@@ -29,6 +31,8 @@ API 명세서
 - Product
   - [모든 상품 리스트 불러오기](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
   - [특정 상품 정보 불러오기](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%83%81%ED%92%88-%EC%A0%95%EB%B3%B4-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
+  - 특정 유저를 위한 상품 추천 리스트
+  - 랜덤 3개 브랜드 별 인기 상품 리스트 불러오기
 
 
 - closet
@@ -45,3 +49,4 @@ API 명세서
 
 - Count_product
   - [특정 user의 product ranking score 별 내림차순 정렬 리스트](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-user%EC%9D%98-product-ranking-score-%EB%B3%84-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EC%A0%95%EB%A0%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
+  - 상품 클릭 가산치 증가
