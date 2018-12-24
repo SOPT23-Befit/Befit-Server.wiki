@@ -30,17 +30,24 @@ API 명세서
 
 - Product
   - [모든 상품 리스트 불러오기](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
+  - [GET] /products?category={category}&brand={brand}&sort={sort}
   - [특정 상품 정보 불러오기](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%83%81%ED%92%88-%EC%A0%95%EB%B3%B4-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
+  - [GET] /products/{product_idx}
   - 특정 유저를 위한 상품 추천 리스트
   - 랜덤 3개 브랜드 별 인기 상품 리스트 불러오기
 
 
 - closet
   - [나에게 맞는 옷 등록](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%98%B7-%EB%93%B1%EB%A1%9D)
+  - [POST] /closet
   - [나에게 맞는 옷 삭제](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%98%B7-%EC%82%AD%EC%A0%9C)
+  - [DELETE] /closet/{closet_idx}
   - [나에게 맞는 옷 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%98%B7-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+  - [GET] /closet
   - [나에게 맞는 특정 옷 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EB%8A%94-%ED%8A%B9%EC%A0%95-%EC%98%B7-%EC%A1%B0%ED%9A%8C) 
+  - [GET] /closet/{closet_idx}
   - [두 개의 옷 사이즈 비교 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%91%90-%EA%B0%9C%EC%9D%98-%EC%98%B7-%EC%82%AC%EC%9D%B4%EC%A6%88-%EB%B9%84%EA%B5%90-%EC%A1%B0%ED%9A%8C)
+  - [GET] /closet/{closet_idx}/compare/{product_idx}
 
 
 - Count_brand
