@@ -32,9 +32,9 @@
 
 
 - closet
-  - [나에게 맞는 옷 등록](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%98%B7-%EB%93%B1%EB%A1%9D)
-  - [나에게 맞는 옷 삭제](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%98%B7-%EC%82%AD%EC%A0%9C)
-  - [나에게 맞는 옷 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EB%8A%94-%EC%98%B7-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+  - [나의 옷장 아이템 등록](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C-%EB%93%B1%EB%A1%9D)
+  - [나의 옷장 아이템 삭제](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%82%AD%EC%A0%9C)
+  - [나의 옷장 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   - [나에게 맞는 특정 옷 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%97%90%EA%B2%8C-%EB%A7%9E%EB%8A%94-%ED%8A%B9%EC%A0%95-%EC%98%B7-%EC%A1%B0%ED%9A%8C) 
   - [두 개의 옷 사이즈 비교 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%91%90-%EA%B0%9C%EC%9D%98-%EC%98%B7-%EC%82%AC%EC%9D%B4%EC%A6%88-%EB%B9%84%EA%B5%90-%EC%A1%B0%ED%9A%8C)
 
