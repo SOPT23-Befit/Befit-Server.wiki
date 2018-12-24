@@ -10,7 +10,7 @@
   - [회원 탈퇴](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
 
 
-- like
+- likes
   - [좋아요 한 상품 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%ED%95%9C-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) 
   - [상품 좋아요](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EC%A2%8B%EC%95%84%EC%9A%94)
   - [상품 좋아요 취소](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C) 
@@ -19,12 +19,12 @@
   - [브랜드 좋아요 취소](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C) 
 
 
-- Brand
+- brands
   - [모든 브랜드 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   - [특정 브랜드 정보 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
   - [브랜드 랭킹 내림차순 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%9E%AD%ED%82%B9-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
-- Product
+- products
   - [모든 상품 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   - [특정 상품 정보 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%83%81%ED%92%88-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
   - [특정 유저를 위한 상품 추천 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%9C%A0%EC%A0%80%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%83%81%ED%92%88-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
