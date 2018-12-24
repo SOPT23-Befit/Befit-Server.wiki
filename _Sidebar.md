@@ -23,12 +23,12 @@
   - [모든 브랜드 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   - [특정 브랜드 정보 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
   - [브랜드 랭킹 내림차순 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%9E%AD%ED%82%B9-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+  - [랜덤 3개 브랜드 별 인기 상품 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%9E%9C%EB%8D%A4-3%EA%B0%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%B3%84-%EC%9D%B8%EA%B8%B0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
 - products
   - [모든 상품 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   - [특정 상품 정보 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%83%81%ED%92%88-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
   - [특정 유저를 위한 상품 추천 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%9C%A0%EC%A0%80%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%83%81%ED%92%88-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
-  - [랜덤 3개 브랜드 별 인기 상품 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%9E%9C%EB%8D%A4-3%EA%B0%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%B3%84-%EC%9D%B8%EA%B8%B0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   - [상품 클릭 가산치 증가](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%ED%81%B4%EB%A6%AD-%EA%B0%80%EC%82%B0%EC%B9%98-%EC%A6%9D%EA%B0%80)
 
 - closet
