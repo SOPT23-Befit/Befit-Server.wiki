@@ -22,7 +22,7 @@
 - Brand
   - [모든 브랜드 리스트 불러오기](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
   - [특정 브랜드 정보 불러오기](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A0%95%EB%B3%B4-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
-
+  - [브랜드 랭킹 내림차순 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%9E%AD%ED%82%B9-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
 - Product
   - [모든 상품 리스트 불러오기](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
@@ -37,11 +37,6 @@
   - [나의 옷장 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   - [나의 옷장 특정 아이템 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%ED%8A%B9%EC%A0%95-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%A1%B0%ED%9A%8C) 
   - [나의 옷장 아이템과 나의 선택 상품 사이즈 비교 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C%EA%B3%BC-%EB%82%98%EC%9D%98-%EC%84%A0%ED%83%9D-%EC%83%81%ED%92%88-%EC%82%AC%EC%9D%B4%EC%A6%88-%EB%B9%84%EA%B5%90-%EC%A1%B0%ED%9A%8C)
-
-
-- Count_brand
-  - [특정 user의 brand ranking score 별 내림차순 정렬 리스트](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-user%EC%9D%98-brand-ranking-score-%EB%B3%84-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EC%A0%95%EB%A0%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
-
 
 - Count_product
   - [특정 user의 product ranking score 별 내림차순 정렬 리스트](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-user%EC%9D%98-product-ranking-score-%EB%B3%84-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EC%A0%95%EB%A0%AC-%EB%A6%AC%EC%8A%A4%ED%8A%B8)
