@@ -29,7 +29,7 @@
   - [특정 상품 정보 불러오기](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%83%81%ED%92%88-%EC%A0%95%EB%B3%B4-%EB%B6%88%EB%9F%AC%EC%98%A4%EA%B8%B0)
   - 특정 유저를 위한 상품 추천 리스트
   - 랜덤 3개 브랜드 별 인기 상품 리스트 불러오기
-
+  - 상품 클릭 가산치 증가
 
 - closet
   - [나의 옷장 아이템 등록](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C-%EB%93%B1%EB%A1%9D)
