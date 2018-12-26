@@ -177,7 +177,7 @@ API 명세서
 
 - search
 
-  - [브랜드 검색]()
+  - [브랜드 검색](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EA%B2%80%EC%83%89)
 
     ```
     [GET] /search/brands?name="유니"(+token)
