@@ -180,12 +180,12 @@ API 명세서
   - [브랜드 검색](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EA%B2%80%EC%83%89)
 
     ```
-    [GET] /search/brands?name="유니"(+token)
+    [GET] /search/brands?name={name} (+token)
     ```
 
   - [상품 검색](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EA%B2%80%EC%83%89)
 
     ```
-    [GET] /search/products?name="자켓" (+token)
+    [GET] /search/products?name={name} (+token)
     ```
 
