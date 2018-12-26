@@ -174,3 +174,18 @@ API 명세서
     ```
     [GET] /closet/{closet_idx}/compare/{product_idx} (+token)
     ```
+
+- search
+
+  - [브랜드 검색]()
+
+    ```
+    [GET] /search/brands?name="유니"(+token)
+    ```
+
+  - [상품 검색]()
+
+    ```
+    [GET] /search/products?name="자켓" (+token)
+    ```
+
