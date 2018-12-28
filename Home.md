@@ -1,5 +1,12 @@
 Welcome to the Befit-Server wiki!
 
+완료 사항
+```
+auth - 로그인
+user - 회원 조회 / 회원 가입 / 특정 회원 브랜드 수정 / 특정 회원 통합 로그인 폼 정보 수정 / 회원 탈퇴
+```
+> 아직 password 암호화 안되있습니다.
+
 API 명세서
 
 - auth 
