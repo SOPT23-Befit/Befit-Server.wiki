@@ -3,9 +3,8 @@ Welcome to the Befit-Server wiki!
 완료 사항
 ```
 auth - 로그인
-user - 회원 조회 / 회원 가입 / 특정 회원 브랜드 수정 / 특정 회원 통합 로그인 폼 정보 수정 / 회원 탈퇴
+user - 회원 조회 / 회원 가입 / 특정 회원 브랜드 수정 / 특정 회원 통합 로그인 폼 정보 수정 / 회원 탈퇴 / 패스워드 찾기를 위한 회원 조회 / 회원 정보 수정
 ```
-> 아직 password 암호화 안되있습니다.
 
 API 명세서
 
@@ -40,7 +39,7 @@ API 명세서
   - [회원 정보 수정](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
 
     ```
-    [PUT] /user (+token +request_body)
+    [PUT] /user (+token) <!--password 변경 api-->
     ```
 
   - [특정 회원 브랜드 수정](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%ED%9A%8C%EC%9B%90-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%88%98%EC%A0%95)
