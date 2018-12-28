@@ -25,6 +25,12 @@ API 명세서
     [GET] /user  (+token)
     ```
 
+  - [패스워드 찾기를 위한 회원 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8C%A8%EC%8A%A4%EC%9B%8C%EB%93%9C-%EC%B0%BE%EA%B8%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%9A%8C%EC%9B%90-%EC%A1%B0%ED%9A%8C)
+
+    ```
+    [POST] /user/passwordFind  (+request_body)
+    ```
+
   - [회원 가입](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
 
     ```
