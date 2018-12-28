@@ -3,6 +3,7 @@
 
 - user
   - [회원 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A1%B0%ED%9A%8C)
+  - [패스워드 찾기를 위한 회원 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8C%A8%EC%8A%A4%EC%9B%8C%EB%93%9C-%EC%B0%BE%EA%B8%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%9A%8C%EC%9B%90-%EC%A1%B0%ED%9A%8C)
   - [회원 가입](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
   - [회원 정보 수정](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
   - [특정 회원 브랜드 수정](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%ED%9A%8C%EC%9B%90-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%88%98%EC%A0%95)
