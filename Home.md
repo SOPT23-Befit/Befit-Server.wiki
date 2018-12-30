@@ -107,7 +107,7 @@ API 명세서
 
 - brands
 
-  - [모든 브랜드 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+  - [모든 브랜드 리스트 조회 - 이니셜로 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
     ```
     [GET] /brands?initial={initial} (+token)
@@ -119,7 +119,7 @@ API 명세서
     [GET] /brands/{brand_idx} (+token)
     ```
 
-  - [브랜드 랭킹 내림차순 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%9E%AD%ED%82%B9-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+  - [브랜드 랭킹 내림차순 리스트 조회 - 10개](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%9E%AD%ED%82%B9-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
     ```
     [GET] /brands/preference (+token)
