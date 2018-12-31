@@ -21,7 +21,7 @@
 
 
 - brands
-  - [모든 브랜드 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+  - [상품 리스트 조회 (전체, 카테고리, 브랜드 {with 최신순 인기순} )](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C-(%EC%A0%84%EC%B2%B4,-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC,-%EB%B8%8C%EB%9E%9C%EB%93%9C-%7Bwith-%EC%B5%9C%EC%8B%A0%EC%88%9C-%EC%9D%B8%EA%B8%B0%EC%88%9C%7D-))
   - [특정 브랜드 정보 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
   - [브랜드 랭킹 내림차순 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%9E%AD%ED%82%B9-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
   - [랜덤 3개 브랜드 별 인기 상품 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%9E%9C%EB%8D%A4-3%EA%B0%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%B3%84-%EC%9D%B8%EA%B8%B0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
