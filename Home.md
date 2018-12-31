@@ -133,16 +133,20 @@ API 명세서
 
 - products
 
-  - [모든 상품 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+  - [상품 리스트 조회 (전체, 카테고리, 브랜드 {with 최신순 인기순} )](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%AA%A8%EB%93%A0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
     ```
     [GET] /products?category={category}&brand={brand}&sort={sort} (+token)
     ```
 
-  - [특정 상품 정보 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%83%81%ED%92%88-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+  - [특정 상품 정보 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C-(%EC%A0%84%EC%B2%B4,-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC,-%EB%B8%8C%EB%9E%9C%EB%93%9C-%7Bwith-%EC%B5%9C%EC%8B%A0%EC%88%9C-%EC%9D%B8%EA%B8%B0%EC%88%9C%7D-))
 
     ```
-    [GET] /products/{product_idx} (+token)
+    [GET] /products (+token)
+    [GET] /products/new/category/{category_idx} (+token)
+    [GET] /products/popular/category/{category_idx} (+token)
+    [GET] /products/new/brand/{brand_idx} (+token)
+    [GET] /products/popular/brand/{brand_idx} (+token)    
     ```
 
   - [특정 유저를 위한 상품 추천 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%9C%A0%EC%A0%80%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%83%81%ED%92%88-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
