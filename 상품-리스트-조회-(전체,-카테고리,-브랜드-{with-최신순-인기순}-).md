@@ -7,7 +7,6 @@
 | GET    | /products/popular/category/{category_idx}      | 카테고리 조회, 인기순        |
 | GET    | /products/new/brand/{brand_idx}                | 브랜드 상품 조회, 최신순     |
 | GET    | /products/popular/brand/{brand_idx}            | 브랜드 상품 조회, 인기순     |
-| GET    | /product/brand/{brand_idx}?category={category} | 브랜드, 카테고리 조회 (옷장) |
 
 
 
