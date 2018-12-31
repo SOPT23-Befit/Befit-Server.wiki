@@ -157,11 +157,6 @@ API 명세서
     [GET] /products/forUserRec (+token)
     ```
 
-  - [상품 클릭 가산치 증가](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%ED%81%B4%EB%A6%AD-%EA%B0%80%EC%82%B0%EC%B9%98-%EC%A6%9D%EA%B0%80)
-
-    ```
-    [PUT] /products/{product_idx}/click (+token)
-    ```
 
 
 - closet
