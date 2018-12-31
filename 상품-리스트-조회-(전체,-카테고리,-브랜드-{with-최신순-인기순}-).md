@@ -33,76 +33,70 @@ Authorization: token
     "message": "상품 전체 조회 성공",
     "data": [
         {
-            "products": {
-                "idx": 1,
-                "name": "[5차 딜리버리][UNISEX] 헤비 울 오버핏 로브 롱코트 (Black)",
-                "price": "249,000",
-                "image_url": "https://image.musinsa.com/images/goods_img/20161103/440575/440575_2_500.jpg",
-                "product_category": "Coat",
-                "brand_idx": 1,
-                "link": "",
-                "measure": {
-                    "L": {
-                        "총장": "116",
-                        "가슴단면": "60",
-                        "소매길이": "87",
-                        "어깨너비": "0"
-                    },
-                    "M": {
-                        "총장": "113",
-                        "가슴단면": "57.5",
-                        "소매길이": "86",
-                        "어깨너비": "0"
-                    },
-                    "S": {
-                        "총장": "110",
-                        "가슴단면": "55.5",
-                        "소매길이": "83.5",
-                        "어깨너비": "0"
-                    }
+            "idx": 1,
+            "name": "[5차 딜리버리][UNISEX] 헤비 울 오버핏 로브 롱코트 (Black)",
+            "price": "249,000",
+            "image_url": "https://image.musinsa.com/images/goods_img/20161103/440575/440575_2_500.jpg",
+            "product_category_index": 2,
+            "brand_idx": "1",
+            "date": "2018-12-03T00:00:00.000+0000",
+            "link": "",
+            "measure": {
+                "L": {
+                    "총장": "116",
+                    "가슴단면": "60",
+                    "소매길이": "87",
+                    "어깨너비": "0"
                 },
-                "date": "2018-12-09T00:00:00.000+0000",
-                "like_score": 1
+                "M": {
+                    "총장": "113",
+                    "가슴단면": "57.5",
+                    "소매길이": "86",
+                    "어깨너비": "0"
+                },
+                "S": {
+                    "총장": "110",
+                    "가슴단면": "55.5",
+                    "소매길이": "83.5",
+                    "어깨너비": "0"
+                }
             },
-            "brand_Korean_name": "프레리",
-            "brand_English_name": "PRAIRIE",
-            "product_like": false
+            "like_score": 1,
+            "product_like": 0,
+            "brand_Korean_name": "프레리"
         },
         {
-            "products": {
-                "idx": 1,
-                "name": "[10차 딜리버리][UNISEX] 프레리-도그 자수 글렌체크 울 오버 셔츠 (BR",
-                "price": "79,000",
-                "image_url": "https://image.musinsa.com/images/goods_img/20170928/645911/645911_1_500.jpg",
-                "product_category": "Shirts",
-                "brand_idx": 1,
-                "link": "",
-                "measure": {
-                    "L": {
-                        "총장": "91",
-                        "가슴단면": "61",
-                        "소매길이": "58",
-                        "어깨너비": "59"
-                    },
-                    "M": {
-                        "총장": "87",
-                        "가슴단면": "58",
-                        "소매길이": "56",
-                        "어깨너비": "57"
-                    },
-                    "S": {
-                        "총장": "85",
-                        "가슴단면": "55",
-                        "소매길이": "53.5",
-                        "어깨너비": "54"
-                    }
+            "idx": 2,
+            "name": "[5차 딜리버리][UNISEX] 오버핏 버터 플라워 자수 스웻 셔츠 (Black)",
+            "price": "69,000",
+            "image_url": "https://image.musinsa.com/images/goods_img/20170125/476242/476242_4_500.jpg",
+            "product_category_index": 7,
+            "brand_idx": "1",
+            "date": "2018-11-06T00:00:00.000+0000",
+            "link": "",
+            "measure": {
+                "L": {
+                    "총장": "79.5",
+                    "가슴단면": "66",
+                    "소매길이": "60",
+                    "어깨너비": "64"
                 },
-                "date": "2018-11-27T00:00:00.000+0000",
-                "like_score": 597
+                "M": {
+                    "총장": "77",
+                    "가슴단면": "61",
+                    "소매길이": "58",
+                    "어깨너비": "62"
+                },
+                "S": {
+                    "총장": "74",
+                    "가슴단면": "58",
+                    "소매길이": "56.5",
+                    "어깨너비": "59"
+                }
             },
-            "brand_Korean_name": "프레리",
-            "brand_English_name": "PRAIRIE",
-            "product_like": false
+            "like_score": 931,
+            "product_like": 0,
+            "brand_Korean_name": "프레리"
         }]
 }
 ```
