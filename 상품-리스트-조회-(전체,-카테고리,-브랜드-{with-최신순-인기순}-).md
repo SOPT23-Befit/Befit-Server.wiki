@@ -38,7 +38,7 @@ Authorization: token
             "price": "249,000",
             "image_url": "https://image.musinsa.com/images/goods_img/20161103/440575/440575_2_500.jpg",
             "product_category_index": 2,
-            "brand_idx": "1",
+            "brand_idx": 1,
             "date": "2018-12-03T00:00:00.000+0000",
             "link": "",
             "measure": {
@@ -71,7 +71,7 @@ Authorization: token
             "price": "69,000",
             "image_url": "https://image.musinsa.com/images/goods_img/20170125/476242/476242_4_500.jpg",
             "product_category_index": 7,
-            "brand_idx": "1",
+            "brand_idx": 1,
             "date": "2018-11-06T00:00:00.000+0000",
             "link": "",
             "measure": {
