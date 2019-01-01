@@ -160,6 +160,11 @@ API 명세서
 
 
 - closet
+  - [옷장 아이템 등록을 위한 상품 검색]()
+    
+    ```
+    [GET] /closet/brands/{brand_idx}/category/{category_idx} (+token)
+    ```
 
   - [나의 옷장 아이템 등록](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C-%EB%93%B1%EB%A1%9D)
 
