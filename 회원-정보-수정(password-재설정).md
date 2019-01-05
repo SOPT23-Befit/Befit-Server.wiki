@@ -27,35 +27,15 @@ Content-Type: application/json
 ```
 {
     "status": 200,
-    "message": "user_no : 1 회원 정보 수정 성공",
+    "message": "user_no : 7 회원 비밀번호 정보 수정 성공",
     "data": null
-}
 ```
 
 ##### 회원 정보 수정 실패
-> password 누락
-```
-{
-    "status": 404,
-    "message": "회원을 찾을 수 없습니다.",
-    "data": null
-}
-```
- 
-> index 누락
 ```
 {
     "status": 204,
     "message": "회원 수정 정보가 잘못되었습니다.",
-    "data": null
-}
-```
-
-> 내용 누락
-```
-{
-    "status": 400,
-    "message": "회원 수정 정보가 없습니다.",
     "data": null
 }
 ```
