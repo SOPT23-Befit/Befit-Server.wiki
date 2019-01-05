@@ -27,8 +27,9 @@ Content-Type: application/json
 ```
 {
     "status": 200,
-    "message": "user_no : 7 회원 비밀번호 정보 수정 성공",
+    "message": "회원 비밀번호 정보 수정 성공",
     "data": null
+}
 ```
 
 ##### 회원 정보 수정 실패
