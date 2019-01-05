@@ -108,7 +108,7 @@ API 명세서
 
 - brands
 
-  - [이니셜로 브랜드 리스트 조회 - 이니셜로 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%9D%B4%EB%8B%88%EC%85%9C%EB%A1%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+  - [이니셜로 브랜드 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%9D%B4%EB%8B%88%EC%85%9C%EB%A1%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
     ```
     [GET] /brands?initial={initial} (+token)
