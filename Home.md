@@ -1,5 +1,7 @@
 Welcome to the Befit-Server wiki!
 
+## 192.168.0.33:8080
+
 완료 사항
 ```
 auth - 로그인
