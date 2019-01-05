@@ -1,6 +1,7 @@
 Welcome to the Befit-Server wiki!
 
 ## 13.209.168.93:8080
+## befitapi.tk:8080
 
 완료 사항
 ```
