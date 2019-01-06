@@ -3,18 +3,7 @@ Welcome to the Befit-Server wiki!
 ## 13.209.168.93:8080
 ## befitapi.tk:8080
 
-### 여성 메인 브랜드                                              ### 남성 메인 브랜드 
-
-| 브랜드 명       | 브랜드 idx |
-| --------------- | ---------- |
-| IST KUNST       | 18         |
-| INSILENCE       | 22         |
-| COVERNAT        | 7          |
-| LIBERTENG       | 10         |
-| ANDERSSON BELL  | 9          |
-| ROMANTIC CROWN  | 12         |
-| CRITIC          | 14         |
-| THISISNEVERTHAT | 17         |
+#### 여성 메인 브랜드                                              
 
 | 브랜드 명       | 브랜드 idx |
 | --------------- | ---------- |
@@ -27,7 +16,7 @@ Welcome to the Befit-Server wiki!
 | CRITIC          | 14         |
 | THISISNEVERTHAT | 17         |
 
-### 남성 메인 브랜드 
+#### 남성 메인 브랜드 
 
 | 브랜드 명       | 브랜드 idx |
 | --------------- | ---------- |
