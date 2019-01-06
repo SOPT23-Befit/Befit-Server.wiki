@@ -13,6 +13,51 @@ search - 브랜드 검색
 products - 상품 전체 조회 / 카테고리 상품 조회(인기순,신상순) / 브랜드 상품 조회(인기순, 신상순)
 ```
 
+| 브랜드 명    | 브랜드 idx |
+| ------------ | ---------- |
+| MINAV        |            |
+| LAFUDGESTORE |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+|              |            |
+
+##### 여성 메인 브랜드
+| 브랜드 명       | 브랜드 idx |
+| --------------- | ---------- |
+| MINAV           | 2          |
+| LAFUDGESTORE    | 3          |
+| MORE OR LESS    | 32         |
+| OiOi            | 37         |
+| ANDERSSON BELL  | 9          |
+| ROMANTIC CROWN  | 12         |
+| CRITIC          | 14         |
+| THISISNEVERTHAT | 17         |
+
+##### 남성 메인 브랜드 
+| IST KUNST       | 18         |
+| INSILENCE       | 22         |
+| COVERNAT        | 7          |
+| LIBERTENG       | 10         |
+| ANDERSSON BELL  | 9          |
+| ROMANTIC CROWN  | 12         |
+| CRITIC          | 14         |
+| THISISNEVERTHAT | 17         |
+
+
 API 명세서
 
 - auth 
