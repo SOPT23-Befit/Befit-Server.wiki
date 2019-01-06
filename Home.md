@@ -4,6 +4,7 @@ Welcome to the Befit-Server wiki!
 ## befitapi.tk:8080
 
 ### 여성 메인 브랜드
+
 | 브랜드 명       | 브랜드 idx |
 | --------------- | ---------- |
 | MINAV           | 2          |
@@ -16,6 +17,7 @@ Welcome to the Befit-Server wiki!
 | THISISNEVERTHAT | 17         |
 
 ### 남성 메인 브랜드 
+
 | 브랜드 명       | 브랜드 idx |
 | --------------- | ---------- |
 | IST KUNST       | 18         |
