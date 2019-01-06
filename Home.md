@@ -43,7 +43,7 @@ API 명세서
     [POST] /user (+request_body)
     ```
 
-  - [회원 정보 수정](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
+  - [회원 정보 수정 (password 변경)](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95(password-%EC%9E%AC%EC%84%A4%EC%A0%95))
 
     ```
     [PUT] /user (+token) <!--password 변경 api-->
