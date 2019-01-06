@@ -1,7 +1,6 @@
 Welcome to the Befit-Server wiki!
 
 ## 13.209.168.93:8080
-## befitapi.tk:8080
 
 #### 여성 메인 브랜드                                              
 
@@ -227,6 +226,11 @@ Welcome to the Befit-Server wiki!
   - [상품 검색](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EA%B2%80%EC%83%89)
 
     ```
-    [GET] /search/products?name={name} (+token)
+    [GET] /search/products/new?name={name} (+token)
+    [GET] /search/products/popular?name={name} (+token)
+    ```
+  - [상품검색 초기 페이지](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88%EA%B2%80%EC%83%89-%EC%B4%88%EA%B8%B0-%ED%8E%98%EC%9D%B4%EC%A7%80)
+    ```
+    [GET] /search/firstSearchPage (+token)
     ```
 
