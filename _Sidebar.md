@@ -43,3 +43,4 @@
 - search
   - [브랜드 검색](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EA%B2%80%EC%83%89)
   - [상품 검색](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EA%B2%80%EC%83%89)
+  - [상품검색 초기 페이지](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88%EA%B2%80%EC%83%89-%EC%B4%88%EA%B8%B0-%ED%8E%98%EC%9D%B4%EC%A7%80)
