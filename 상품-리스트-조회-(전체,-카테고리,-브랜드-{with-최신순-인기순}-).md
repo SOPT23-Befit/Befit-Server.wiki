@@ -47,39 +47,7 @@ Authorization: token
     "message": "상품 전체 조회 성공",
     "data": [
         {
-            "idx": 1,
-            "name": "[5차 딜리버리][UNISEX] 헤비 울 오버핏 로브 롱코트 (Black)",
-            "price": "249,000",
-            "image_url": "https://image.musinsa.com/images/goods_img/20161103/440575/440575_2_500.jpg",
-            "product_category_index": 2,
-            "brand_idx": 1,
-            "date": "2018-12-03T00:00:00.000+0000",
-            "link": "",
-            "measure": {
-                "L": {
-                    "총장": "116",
-                    "가슴단면": "60",
-                    "소매길이": "87",
-                    "어깨너비": "0"
-                },
-                "M": {
-                    "총장": "113",
-                    "가슴단면": "57.5",
-                    "소매길이": "86",
-                    "어깨너비": "0"
-                },
-                "S": {
-                    "총장": "110",
-                    "가슴단면": "55.5",
-                    "소매길이": "83.5",
-                    "어깨너비": "0"
-                }
-            },
-            "like_score": 1,
-            "product_like": 0,
-            "brand_Korean_name": "프레리"
-        },
-        {
+            {
             "idx": 2,
             "name": "[5차 딜리버리][UNISEX] 오버핏 버터 플라워 자수 스웻 셔츠 (Black)",
             "price": "69,000",
@@ -87,7 +55,7 @@ Authorization: token
             "product_category_index": 7,
             "brand_idx": 1,
             "date": "2018-11-06T00:00:00.000+0000",
-            "link": "",
+            "link": "m.prairie-store.com/product/4%EC%B0%A8-%EB%94%9C%EB%A6%AC%EB%B2%84%EB%A6%ACunisex-%EC%98%A4%EB%B2%84%ED%95%8F-%EB%B2%84%ED%84%B0-%ED%94%8C%EB%9D%BC%EC%9B%8C-%EC%9E%90%EC%88%98-%EC%8A%A4%EC%9B%BB-%EC%85%94%EC%B8%A0-black/199/category/55/display/1/",
             "measure": {
                 "L": {
                     "총장": "79.5",
@@ -110,7 +78,42 @@ Authorization: token
             },
             "like_score": 931,
             "product_like": 0,
-            "brand_Korean_name": "프레리"
+            "name_korean": "프레리",
+            "name_english": "PRAIRIE"
+        },
+        {
+            "idx": 4,
+            "name": "[UNISEX] 헤비 울 체크 더플코트 (GREEN)",
+            "price": "249,000",
+            "image_url": "https://image.musinsa.com/images/goods_img/20180904/846429/846429_2_500.jpg",
+            "product_category_index": 2,
+            "brand_idx": 1,
+            "date": "2018-11-28T00:00:00.000+0000",
+            "link": "m.prairie-store.com/product/8%EC%B0%A8-%EB%94%9C%EB%A6%AC%EB%B2%84%EB%A6%ACunisex-%EC%B2%B4%ED%81%AC-%ED%97%A4%EB%B9%84-%EC%9A%B8-%EB%93%9C%EB%A1%AD-%EC%88%84%EB%8D%94-%EC%98%A4%EB%B2%84-%EC%BD%94%ED%8A%B8-green/350/category/55/display/1/",
+            "measure": {
+                "L": {
+                    "총장": "103",
+                    "가슴단면": "64",
+                    "소매길이": "62",
+                    "어깨너비": "51"
+                },
+                "M": {
+                    "총장": "100",
+                    "가슴단면": "61",
+                    "소매길이": "61",
+                    "어깨너비": "49"
+                },
+                "S": {
+                    "총장": "97",
+                    "가슴단면": "58",
+                    "소매길이": "60",
+                    "어깨너비": "47"
+                }
+            },
+            "like_score": 115,
+            "product_like": 0,
+            "name_korean": "프레리",
+            "name_english": "PRAIRIE"
         }]
 }
 ```
