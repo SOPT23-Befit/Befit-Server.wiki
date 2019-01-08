@@ -23,7 +23,8 @@
 | measure                | Object | 상품 치수                                                |
 | like_score             | int    | 상품 좋아요 갯수                                         |
 | product_like           | int    | 로그인 유저의 해당 브랜드 좋아요 유무 0 : x, 1: 좋아요 o |
-| brand_Korean_name      | String | 해당 상품 브랜드 korean 이름                             |
+| name_korean      | String | 해당 상품 브랜드 korean 이름                             |
+| name_english      | String | 해당 상품 브랜드 english 이름                             |
 
 #### 요청 헤더
 
