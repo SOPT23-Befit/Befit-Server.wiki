@@ -28,6 +28,24 @@ Welcome to the Befit-Server wiki!
 | CRITIC          | 14         |
 | THISISNEVERTHAT | 17         |
 
+#### 카테고리 idx
+
+| 카테고리      | 카테고리 idx |
+| --------------- | ---------- |
+| Outer      | 0         |
+| Jacket | 1         |
+| Coat| 2          |
+| Shirts| 3|
+| Knits | 4|
+| Hoody | 5|
+| Sweat-Shirts | 6|
+| T-Shirts | 7|
+| Onepiece | 8|
+| Jeans| 9|
+| Pants| 10|
+| Slacks| 11|
+| Short-Pants| 12|
+| Skirts| 13|
 
 #### API 명세서
 
