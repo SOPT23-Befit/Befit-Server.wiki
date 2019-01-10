@@ -3,10 +3,16 @@
 | 메서드 | 경로                                           | 짧은 설명                    |
 | ------ | ---------------------------------------------- | ---------------------------- |
 | GET    | /products                                      | 상품 전체 조회               |
-| GET    | /products/new/category/{category_idx}          | 카테고리 조회, 최신순        |
-| GET    | /products/popular/category/{category_idx}      | 카테고리 조회, 인기순        |
+| GET    | /products/new/category/{category_idx}?gender={gender}          | 카테고리 조회, 최신순        |
+| GET    | /products/popular/category/{category_idx}?gender={gender}      | 카테고리 조회, 인기순        |
 | GET    | /products/new/brand/{brand_idx}                | 브랜드 상품 조회, 최신순     |
 | GET    | /products/popular/brand/{brand_idx}            | 브랜드 상품 조회, 인기순     |
+
+#### QueryString 설명
+
+| Parameter | Type   | 필수여부 | 예시          | 기본값 |
+| --------- | ------ | -------- | ------------- | ------ |
+| name  | string | Y        | gender=여성 | -      |
 
 #### 변수 설명
 
