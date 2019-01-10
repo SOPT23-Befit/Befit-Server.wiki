@@ -12,7 +12,7 @@
 
 | Parameter | Type   | 필수여부 | 예시          | 기본값 |
 | --------- | ------ | -------- | ------------- | ------ |
-| name  | string | Y        | gender=여성 | -      |
+| gender  | string | Y        | gender=여성 / gender=남성 | -      |
 
 #### 변수 설명
 
