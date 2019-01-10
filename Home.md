@@ -1,8 +1,8 @@
-Welcome to the Befit-Server wiki!
+# Welcome to the Befit-Server wiki!
 
 ## befitapi.tk:8080
 
-#### 여성 메인 브랜드                                              
+### 여성 메인 브랜드                                              
 
 | 브랜드 명       | 브랜드 idx |
 | --------------- | ---------- |
@@ -15,7 +15,7 @@ Welcome to the Befit-Server wiki!
 | CRITIC          | 14         |
 | THISISNEVERTHAT | 17         |
 
-#### 남성 메인 브랜드 
+### 남성 메인 브랜드 
 
 | 브랜드 명       | 브랜드 idx |
 | --------------- | ---------- |
@@ -28,227 +28,226 @@ Welcome to the Befit-Server wiki!
 | CRITIC          | 14         |
 | THISISNEVERTHAT | 17         |
 
-#### 카테고리 idx
+### 카테고리 idx
 
-| 카테고리      | 카테고리 idx |
-| --------------- | ---------- |
-| Outer      | 0         |
-| Jacket | 1         |
-| Coat| 2          |
-| Shirts| 3|
-| Knits | 4|
-| Hoody | 5|
-| Sweat-Shirts | 6|
-| T-Shirts | 7|
-| Onepiece | 8|
-| Jeans| 9|
-| Pants| 10|
-| Slacks| 11|
-| Short-Pants| 12|
-| Skirts| 13|
+| 카테고리     | 카테고리 idx |
+| ------------ | ------------ |
+| Outer        | 0            |
+| Jacket       | 1            |
+| Coat         | 2            |
+| Shirts       | 3            |
+| Knits        | 4            |
+| Hoody        | 5            |
+| Sweat-Shirts | 6            |
+| T-Shirts     | 7            |
+| Onepiece     | 8            |
+| Jeans        | 9            |
+| Pants        | 10           |
+| Slacks       | 11           |
+| Short-Pants  | 12           |
+| Skirts       | 13           |
 
-#### API 명세서
+### API 명세서
 
-- auth 
+#### auth 
 
-  - [로그인](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8) 
+- [로그인](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%A1%9C%EA%B7%B8%EC%9D%B8) 
 
-    ```
-    [POST] /login
-    ```
+  ```
+  [POST] /login
+  ```
 
-- user
+#### User
 
-  - [회원 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A1%B0%ED%9A%8C)
+- [회원 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A1%B0%ED%9A%8C)
 
-    ```
-    [GET] /user  (+token)
-    ```
+  ```
+  [GET] /user  (+token)
+  ```
 
-  - [패스워드 찾기를 위한 회원 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8C%A8%EC%8A%A4%EC%9B%8C%EB%93%9C-%EC%B0%BE%EA%B8%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%9A%8C%EC%9B%90-%EC%A1%B0%ED%9A%8C)
+- [패스워드 찾기를 위한 회원 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8C%A8%EC%8A%A4%EC%9B%8C%EB%93%9C-%EC%B0%BE%EA%B8%B0%EB%A5%BC-%EC%9C%84%ED%95%9C-%ED%9A%8C%EC%9B%90-%EC%A1%B0%ED%9A%8C)
 
-    ```
-    [POST] /user/passwordFind  (+request_body)
-    ```
+  ```
+  [POST] /user/passwordFind  (+request_body)
+  ```
 
-  - [회원 가입](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
+- [회원 가입](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EA%B0%80%EC%9E%85)
 
-    ```
-    [POST] /user (+request_body)
-    ```
+  ```
+  [POST] /user (+request_body)
+  ```
 
-  - [회원 정보 수정 (password 변경)](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95(password-%EC%9E%AC%EC%84%A4%EC%A0%95))
+- [회원 정보 수정(password 재설정)](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95(password-%EC%9E%AC%EC%84%A4%EC%A0%95))
 
-    ```
-    [PUT] /user (+token) <!--password 변경 api-->
-    ```
+  ```
+  [PUT] /user (+request_body) 
+  ```
 
-  - [특정 회원 브랜드 수정](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%ED%9A%8C%EC%9B%90-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%88%98%EC%A0%95)
+- [특정 회원 브랜드 수정](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%ED%9A%8C%EC%9B%90-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%88%98%EC%A0%95)
 
-    ```
-    [PUT] /user/brand (+token +request_body)
-    ```
+  ```
+  [PUT] /user/brand (+token +request_body)
+  ```
 
-  - [특정 회원 통합 로그인 폼 정보 수정](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%ED%9A%8C%EC%9B%90-%ED%86%B5%ED%95%A9-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%8F%BC-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
+- [특정 회원 통합 로그인 폼 정보 수정](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%ED%9A%8C%EC%9B%90-%ED%86%B5%ED%95%A9-%EB%A1%9C%EA%B7%B8%EC%9D%B8-%ED%8F%BC-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
 
-    ```
-    [PUT] /user/conbineForm (+token +request_body)
-    ```
+  ```
+  [PUT] /user/conbineForm (+token +request_body)
+  ```
 
-  - [회원 탈퇴](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
+- [회원 탈퇴](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%9A%8C%EC%9B%90-%ED%83%88%ED%87%B4)
 
-    ```
-    [DELETE] /user (+token)
-    ```
+  ```
+  [DELETE] /user (+token)
+  ```
 
 
 
-- likes
+#### Like
 
-  - [좋아요 한 상품 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%ED%95%9C-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) 
+- [좋아요 한 상품 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%ED%95%9C-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C) 
 
-    ```
-    [GET] /likes/products (+token)
-    ```
+  ```
+  [GET] /likes/products (+token)
+  ```
 
-  - [상품 좋아요](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EC%A2%8B%EC%95%84%EC%9A%94)
+- [상품 좋아요](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EC%A2%8B%EC%95%84%EC%9A%94)
 
-    ```
-    [POST] /likes/products/{product_idx} (+token)
-    ```
+  ```
+  [POST] /likes/products/{product_idx} (+token)
+  ```
 
-  - [상품 좋아요 취소](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C) 
+- [상품 좋아요 취소](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C) 
 
-    ```
-    [DELETE] /likes/products/{product_idx} (+token)
-    ```
+  ```
+  [DELETE] /likes/products/{product_idx} (+token)
+  ```
 
-  - [좋아요 한 브랜드 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%ED%95%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+- [좋아요 한 브랜드 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%A2%8B%EC%95%84%EC%9A%94-%ED%95%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
-    ```
-    [GET] /likes/brands (+token)
-    ```
+  ```
+  [GET] /likes/brands (+token)
+  ```
 
-  - [브랜드 좋아요](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A2%8B%EC%95%84%EC%9A%94) 
+- [브랜드 좋아요](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A2%8B%EC%95%84%EC%9A%94) 
 
-    ```
-    [POST] /likes/brands/{brand_idx} (+token)
-    ```
+  ```
+  [POST] /likes/brands/{brand_idx} (+token)
+  ```
 
-  - [브랜드 좋아요 취소](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C) 
+- [브랜드 좋아요 취소](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A2%8B%EC%95%84%EC%9A%94-%EC%B7%A8%EC%86%8C) 
 
-    ```
-    [DELETE] /likes/brands/{brand_idx} (+token)
-    ```
+  ```
+  [DELETE] /likes/brands/{brand_idx} (+token)
+  ```
 
 
 
-- brands
+#### Brands
 
-  - [이니셜로 브랜드 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%9D%B4%EB%8B%88%EC%85%9C%EB%A1%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+- [이니셜로 브랜드 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%9D%B4%EB%8B%88%EC%85%9C%EB%A1%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
-    ```
-    [GET] /brands?initial={initial} (+token)
-    ```
+  ```
+  [GET] /brands?initial={initial} (+token)
+  ```
 
-  - [특정 브랜드 정보 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+- [특정 브랜드 정보 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 
-    ```
-    [GET] /brands/{brand_idx} (+token)
-    ```
+  ```
+  [GET] /brands/{brand_idx} (+token)
+  ```
 
-  - [브랜드 랭킹 내림차순 리스트 조회 - 10개](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%9E%AD%ED%82%B9-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+- [브랜드 랭킹 내림차순 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%9E%AD%ED%82%B9-%EB%82%B4%EB%A6%BC%EC%B0%A8%EC%88%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
-    ```
-    [GET] /brands/preference (+token)
-    ```
+  ```
+  [GET] /brands/preference (+token)
+  ```
 
-  - [랜덤 3개 브랜드 별 인기 상품 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%9E%9C%EB%8D%A4-3%EA%B0%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%B3%84-%EC%9D%B8%EA%B8%B0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+- [랜덤 3개 브랜드 별 인기 상품 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%9E%9C%EB%8D%A4-3%EA%B0%9C-%EB%B8%8C%EB%9E%9C%EB%93%9C-%EB%B3%84-%EC%9D%B8%EA%B8%B0-%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
-    ```
-    [GET] /brands/randomPopular/three (+token)
-    ```
+  ```
+  [GET] /brands/randomPopular/three (+token)
+  ```
 
-- products
+#### Products
 
-  - [상품 리스트 조회 (전체, 카테고리, 브랜드 {with 최신순 인기순} )](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C-(%EC%A0%84%EC%B2%B4,-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC,-%EB%B8%8C%EB%9E%9C%EB%93%9C-%7Bwith-%EC%B5%9C%EC%8B%A0%EC%88%9C-%EC%9D%B8%EA%B8%B0%EC%88%9C%7D-))
+- [상품 리스트 조회 (전체, 카테고리, 브랜드 {with 최신순 인기순} )](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C-(%EC%A0%84%EC%B2%B4,-%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC,-%EB%B8%8C%EB%9E%9C%EB%93%9C-%7Bwith-%EC%B5%9C%EC%8B%A0%EC%88%9C-%EC%9D%B8%EA%B8%B0%EC%88%9C%7D-))
 
-    ```
-    [GET] /products (+token)
-    [GET] /products/new/category/{category_idx} (+token)
-    [GET] /products/popular/category/{category_idx} (+token)
-    [GET] /products/new/brand/{brand_idx} (+token)
-    [GET] /products/popular/brand/{brand_idx} (+token)    
-    ```
+  ```
+  [GET] /products (+token)
+  [GET] /products/new/category/{category_idx} (+token)
+  [GET] /products/popular/category/{category_idx} (+token)
+  [GET] /products/new/brand/{brand_idx} (+token)
+  [GET] /products/popular/brand/{brand_idx} (+token)    
+  ```
 
+- [특정 상품 정보 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%83%81%ED%92%88-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
 
-  - [특정 상품 정보 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%83%81%ED%92%88-%EC%A0%95%EB%B3%B4-%EC%A1%B0%ED%9A%8C)
+  ```
+  [GET] /products/{product_idx} (+token)
+  ```
 
-    ```
-    [GET] /products/{product_idx} (+token)
-    ```
-    
-  - [특정 유저를 위한 상품 추천 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%9C%A0%EC%A0%80%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%83%81%ED%92%88-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
+- [특정 유저를 위한 상품 추천 리스트 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%ED%8A%B9%EC%A0%95-%EC%9C%A0%EC%A0%80%EB%A5%BC-%EC%9C%84%ED%95%9C-%EC%83%81%ED%92%88-%EC%B6%94%EC%B2%9C-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C)
 
-    ```
-    [GET] /products/forUserRec (+token)
-    ```
+  ```
+  [GET] /products/forUserRec (+token)
+  ```
 
+#### Closet
 
+- [옷장 아이템 등록을 위한 상품 검색](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C-%EB%93%B1%EB%A1%9D%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%83%81%ED%92%88-%EA%B2%80%EC%83%89)
 
-- closet
-  - [옷장 아이템 등록을 위한 상품 검색](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C-%EB%93%B1%EB%A1%9D%EC%9D%84-%EC%9C%84%ED%95%9C-%EC%83%81%ED%92%88-%EA%B2%80%EC%83%89)
-    
-    ```
-    [GET] /closet/brands/{brand_idx}/category/{category_idx} (+token)
-    ```
+  ```
+  [GET] /closet/brands/{brand_idx}/category/{category_idx} (+token)
+  ```
 
-  - [나의 옷장 아이템 등록](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C-%EB%93%B1%EB%A1%9D)
+- [나의 옷장 아이템 등록](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C-%EB%93%B1%EB%A1%9D)
 
-    ```
-    [POST] /closet (+token +request_body)
-    ```
+  ```
+  [POST] /closet (+token +request_body)
+  ```
 
-  - [나의 옷장 아이템 삭제](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%82%AD%EC%A0%9C)
+- [나의 옷장 아이템 삭제](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%82%AD%EC%A0%9C)
 
-    ```
-    [DELETE] /closet/{closet_idx} (+token)
-    ```
+  ```
+  [DELETE] /closet/{closet_idx} (+token)
+  ```
 
-  - [나의 옷장 리스트 조회 (카테고리별)](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C---%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84)
+- [나의 옷장 리스트 조회 (카테고리별)](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EB%A6%AC%EC%8A%A4%ED%8A%B8-%EC%A1%B0%ED%9A%8C---%EC%B9%B4%ED%85%8C%EA%B3%A0%EB%A6%AC%EB%B3%84)
 
-    ```
-    [GET] /closet (+token)
-    ```
+  ```
+  [GET] /closet/category/{category_idx} (+token)
+  ```
 
-  - [나의 옷장 특정 아이템 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%ED%8A%B9%EC%A0%95-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%A1%B0%ED%9A%8C) 
+- [나의 옷장 특정 아이템 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%ED%8A%B9%EC%A0%95-%EC%95%84%EC%9D%B4%ED%85%9C-%EC%A1%B0%ED%9A%8C) 
 
-    ```
-    [GET] /closet/{closet_idx} (+token)
-    ```
+  ```
+  [GET] /closet/{closet_idx} (+token)
+  ```
 
-  - [나의 옷장 아이템과 나의 선택 상품 사이즈 비교 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C%EA%B3%BC-%EB%82%98%EC%9D%98-%EC%84%A0%ED%83%9D-%EC%83%81%ED%92%88-%EC%82%AC%EC%9D%B4%EC%A6%88-%EB%B9%84%EA%B5%90-%EC%A1%B0%ED%9A%8C)
+- [나의 옷장 아이템과 나의 선택 상품 사이즈 비교 조회](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%82%98%EC%9D%98-%EC%98%B7%EC%9E%A5-%EC%95%84%EC%9D%B4%ED%85%9C%EA%B3%BC-%EB%82%98%EC%9D%98-%EC%84%A0%ED%83%9D-%EC%83%81%ED%92%88-%EC%82%AC%EC%9D%B4%EC%A6%88-%EB%B9%84%EA%B5%90-%EC%A1%B0%ED%9A%8C)
 
-    ```
-    [GET] /closet/{closet_idx}/compare/{product_idx} (+token)
-    ```
+  ```
+  [GET] /closet/{closet_idx}/compare/{product_idx}?product_size={product_size} (+token)
+  ```
 
-- search
+#### Search
 
-  - [브랜드 검색](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EA%B2%80%EC%83%89)
+- [브랜드 검색](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EB%B8%8C%EB%9E%9C%EB%93%9C-%EA%B2%80%EC%83%89)
 
-    ```
-    [GET] /search/brands?name={name} (+token)
-    ```
+  ```
+  [GET] /search/brands?name={name} (+token)
+  ```
 
-  - [상품 검색](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EA%B2%80%EC%83%89)
+- [상품 검색](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88-%EA%B2%80%EC%83%89)
 
-    ```
-    [GET] /search/products/new?name={name} (+token)
-    [GET] /search/products/popular?name={name} (+token)
-    ```
-  - [상품검색 초기 페이지](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88%EA%B2%80%EC%83%89-%EC%B4%88%EA%B8%B0-%ED%8E%98%EC%9D%B4%EC%A7%80)
-    ```
-    [GET] /search/firstSearchPage (+token)
-    ```
+  ```
+  [GET] /search/products/new?name={name} (+token)
+  [GET] /search/products/popular?name={name} (+token)
+  ```
 
+- [상품검색 초기 페이지](https://github.com/SOPT23-Befit/Befit-Server/wiki/%EC%83%81%ED%92%88%EA%B2%80%EC%83%89-%EC%B4%88%EA%B8%B0-%ED%8E%98%EC%9D%B4%EC%A7%80)
+
+  ```
+  [GET] /search/firstSearchPage (+token)
+  ```
